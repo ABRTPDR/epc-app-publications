@@ -420,6 +420,19 @@
     "2016 – Calvinball"
   ],
   "OEP_CATALOG": {
+    "2026 – The Moonlit Missives": {
+      "issues": [
+        { 
+          "name": "Pre-fest", 
+          "children": [
+            { "name": "StuCCA", "categoryId": 488 },
+            { "name": "Departments", "categoryId": 491 },
+            { "name": "Clubs and Associations", "categoryId": 490 }
+          ]
+        },
+        { "name": "Fest Issues", "categoryId": 492 }
+      ]
+    },
     "2025 – The Shiverline": {
       "issues": [
         { 
@@ -570,6 +583,7 @@
     }
   },
   "OEP_YEARS_ORDER": [
+    "2026 – The Moonlit Missives",
     "2025 – The Shiverline",
     "2024",
     "2023",
