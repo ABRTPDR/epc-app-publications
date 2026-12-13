@@ -190,7 +190,7 @@
         { "name": "Issue Zero (Pre-fest)", "categoryId": 307 }
       ]
     },
-    "2020 – April Fools Press": {
+    "2020 – Unpressedented": {
       "issues": [
         { "name": "Pre-fest",
           "children": [
@@ -205,7 +205,7 @@
         }
       ]
     },
-    "2019": {
+    "2019 – The Reality Check": {
       "issues": [
         {
           "name": "Pre-fest",
@@ -219,7 +219,7 @@
         }
       ]
     },
-    "2018": {
+    "2018 – The Third Eye": {
       "issues": [
         {
           "name": "Pre-fest",
@@ -248,7 +248,7 @@
         }
       ]
     },
-    "2017": {
+    "2017 – Infinite Fest": {
       "issues": [
         {
           "name": "Pre-fest",
@@ -271,10 +271,10 @@
     "2024",
     "2023",
     "2022",
-    "2020 – April Fools Press",
-    "2019",
-    "2018",
-    "2017"
+    "2020 – Unpressedented",
+    "2019 – The Reality Check",
+    "2018 – The Third Eye",
+    "2017 – Infinite Fest"
   ],
   "BEP_CATALOG": {
     "2026 – The Aletheia": {
