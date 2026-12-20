@@ -132,6 +132,13 @@
           "includedArticles": [ 1792 ]
         }
       ]
+    },
+    "2010": {
+      "issues": [
+        { "name": "Issue One", "categoryId": 494 },
+        { "name": "Issue Two", "categoryId": 495 },
+        { "name": "Issue Three", "categoryId": 496 }
+      ]
     }
   },
   "TFP_YEARS_ORDER": [
@@ -145,7 +152,8 @@
     "2019",
     "2018, Sem 2",
     "2018, Sem 1",
-    "2017"
+    "2017",
+    "2010"
   ],
   "AEP_CATALOG": {
     "2026 – The Skeuomorph": {
