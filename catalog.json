@@ -584,6 +584,18 @@
           "includedArticles": [ 771, 773 ]
         }
       ]
+    },
+    "2014 – The Silph Scope": {
+      "issues": [
+        {
+          "name": "Pre-fest",
+          "children": [
+            { "name": "Oasis 2014: That '90s Show", "categoryId": 498 },
+            { "name": "StuCCA", "categoryId": 499 },
+            { "name": "Minor Departments & Clubs", "categoryId": 500 }
+          ]
+        }
+      ]
     }
   },
   "OEP_YEARS_ORDER": [
@@ -595,7 +607,8 @@
     "2019 – The Penning Effect",
     "2018 – Memento Mori",
     "2017",
-    "2016 – Mythology"
+    "2016 – Mythology",
+    "2014 – The Silph Scope"
   ],
   "CF_ISSUES": [
     { "year": "2020 Issue Two", "driveUrl": "https://drive.google.com/file/d/17UCuzeSMMzMH4x4vDuD1rb9E1Jg6-ux5/view?usp=drive_link" },
