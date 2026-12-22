@@ -271,6 +271,22 @@
           ]
         }
       ]
+    },
+    "2014": {
+      "issues": [
+        {
+          "name": "Pre-fest",
+          "children": [
+            { "name": "CoStAA", "categoryId": 507 },
+            { "name": "Minor Departments", "categoryId": 508 },
+            { "name": "Associations and Chapters", "categoryId": 506 },
+            { "name": "Clubs", "categoryId": 510 }
+          ]
+        },
+        { "name": "Issue One", "categoryId": 504 },
+        { "name": "Issue Two", "categoryId": 502 },
+        { "name": "Issue Three", "categoryId": 503 } 
+      ]
     }
   },
   "AEP_YEARS_ORDER": [
@@ -282,7 +298,8 @@
     "2020 – Unpressedented",
     "2019 – The Reality Check",
     "2018 – The Third Eye",
-    "2017 – Infinite Fest"
+    "2017 – Infinite Fest",
+    "2014"
   ],
   "BEP_CATALOG": {
     "2026 – The Aletheia": {
@@ -592,7 +609,8 @@
           "children": [
             { "name": "Oasis 2014: That '90s Show", "categoryId": 498 },
             { "name": "StuCCA", "categoryId": 499 },
-            { "name": "Minor Departments & Clubs", "categoryId": 500 }
+            { "name": "Minor Departments", "categoryId": 500 },
+            { "name": "Clubs", "categoryId": 509 }
           ]
         }
       ]
