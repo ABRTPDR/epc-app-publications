@@ -278,7 +278,7 @@
           "name": "Pre-fest",
           "children": [
             { "name": "CoStAA", "categoryId": 507 },
-            { "name": "Minor Departments", "categoryId": 508 },
+            { "name": "Departments", "categoryId": 508 },
             { "name": "Associations and Chapters", "categoryId": 506 },
             { "name": "Clubs", "categoryId": 510 }
           ]
@@ -609,7 +609,7 @@
           "children": [
             { "name": "Oasis 2014: That '90s Show", "categoryId": 498 },
             { "name": "StuCCA", "categoryId": 499 },
-            { "name": "Minor Departments", "categoryId": 500 },
+            { "name": "Departments", "categoryId": 500 },
             { "name": "Clubs", "categoryId": 509 }
           ]
         }
