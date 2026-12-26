@@ -166,7 +166,8 @@
             { "name": "Tech Teams, Chapters and Associations", "categoryId": 472 },
             { "name": "Clubs", "categoryId": 473 }
           ]
-        }
+        },
+        { "name": "Fest Issues", "categoryId": 511 }
       ]
     },
     "2025 – Tempora Mutantur": {
